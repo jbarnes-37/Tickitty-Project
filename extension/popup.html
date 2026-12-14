@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tickitty by JBIT</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <header>
+      <h1>Tickitty by JBIT</h1>
+      <button id="settings-btn" class="icon-btn" title="Settings">⚙️</button>
+    </header>
+
+    <main>
+      <!-- Settings Panel (Hidden by default) -->
+      <div id="settings-panel" class="settings-panel hidden">
+        <div class="settings-header">
+          <h2>Identity Settings</h2>
+          <button id="close-settings" class="close-btn">&times;</button>
+        </div>
+        <div class="settings-body">
+          <p class="settings-desc">Enter your email to load your whitelisted templates.</p>
+          <div class="dynamic-input-group">
+            <input type="email" id="user-email" placeholder=" " required>
+            <label for="user-email">Email Address</label>
+          </div>
+          <button id="save-email-btn" class="save-btn">Save Configuration</button>
+        </div>
+      </div>
+
+      <!-- Ticket Type Dropdown -->
+      <div class="form-group">
+        <label for="ticket-type">Ticket Type</label>
+        <select id="ticket-type">
+          <option value="" disabled selected>Select a ticket type...</option>
+        </select>
+      </div>
+
+      <!-- Additional Fields Box -->
+      <div class="fields-box-wrapper">
+        <div class="fields-box-title">Additional Fields Box</div>
+        <div id="additional-fields-container" class="additional-fields-box">
+          <div class="placeholder-text">Select a ticket type to see additional fields</div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <button id="submit-btn" disabled>Submit</button>
+      <div class="support-footer">
+        Need help? Contact <a href="mailto:supportbyjbit@gmail.com" id="support-link">supportbyjbit@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

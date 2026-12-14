@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Tickitty by JBIT",
+  "version": "1.0",
+  "description": "Automate ticket submission workflows in HubSpot using local database templates.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "identity",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.hubspot.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.hubspot.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
